@@ -76,15 +76,3 @@ Using these tables by joining them ,I extracted insights about skill demand, sal
 - NULL Handling: Proper filtering of incomplete records (salary_year_avg IS NOT NULL)
 
 
-
-
-**Bold text**
-*Italic text*
-`This is code`
-
-- bullet 1
-- bullet 2
-
-1. number 1
-2. number 2
-
